@@ -28,7 +28,7 @@ trunk serve              # la page seule, http://localhost:8091
 En production, Caddy sert `dist/` (toute adresse inconnue rend
 `index.html`) et passe `/api/*` à `scenar-server`, un conteneur sans réseau
 du compte `geiger` qui sert la socket que systemd lui passe (scénarios dans
-`~geiger/data/scenar/` ; voir `~/git/rtx/geiger`).
+`~geiger/scenar/data/` ; voir `~/git/rtx/geiger`).
 
 ## Licence
 
